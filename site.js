@@ -50,7 +50,13 @@
     var c=getC(); if(c==='yes')loadGA(); else if(c!=='no')setTimeout(banner,900);
     document.addEventListener('click',function(e){
       var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');
-      if(a)trk(a.className==='waf'?'click_whatsapp_float':'click_whatsapp_guide');
+      if(!a)return;
+      /* origin tag written in the message itself: counts requests without cookies */
+      var q=(new URL(a.href).searchParams.get('text')||'').replace(/\n\n\[Web:[^\]]*\]$/,'');
+      var pg=location.pathname.split('/').pop().replace('.html','')||'guida';
+      var ad=/[?&](gclid|gbraid|wbraid)=/.test(location.search)?' ads':'';
+      a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(q+'\n\n[Web: '+pg+ad+']');
+      trk(a.className==='waf'?'click_whatsapp_float':'click_whatsapp_guide');
     });
     var y=document.getElementById('yr'); if(y)y.textContent=new Date().getFullYear();
     if('IntersectionObserver' in window){
