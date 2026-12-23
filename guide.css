@@ -119,16 +119,4 @@ footer a{text-decoration:none}
 .case-fig img{width:100%;height:auto;border-radius:20px;background:var(--mist)}
 .case-fig figcaption{font-size:15px;color:var(--mute);margin-top:10px;line-height:1.5}
 .case-fig figcaption strong{color:var(--ink)}
-.case-card{background:var(--mist);border-radius:24px;padding:8px 26px;margin:30px 0}
-.case-card dl{display:grid;grid-template-columns:minmax(120px,170px) 1fr;column-gap:20px}
-.case-card dt,.case-card dd{padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.45}
-.case-card dt{font-weight:600;color:var(--ink)}
-.case-card dd{color:#2e4a3e}
-.case-card dt:last-of-type,.case-card dd:last-of-type{border-bottom:0}
-@media (max-width:640px){
-  .case-card{padding:6px 20px}
-  .case-card dl{grid-template-columns:1fr}
-  .case-card dt{border-bottom:0;padding-bottom:0}
-  .case-card dd{padding-top:2px}
-}
 @media (max-width:640px){.fleg-1{white-space:normal}}
