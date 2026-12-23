@@ -125,6 +125,21 @@ h2{font-size:clamp(36px,5.6vw,60px);line-height:1.05;font-weight:700;letter-spac
 /* results */
 .night{background:var(--night);color:#f5f5f7}
 .night .head p{color:var(--mint)}
+/* casi clinici nella sezione Risultati */
+.case-hub{margin-top:64px}
+.ch-t{font-size:clamp(24px,3vw,32px);font-weight:700;letter-spacing:-.03em;margin-bottom:20px;color:#fff}
+.ch-card{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(200,221,216,.18);border-radius:28px;padding:20px;text-decoration:none;color:#f5f5f7;transition:background .2s,transform .2s}
+.ch-card:hover{background:rgba(255,255,255,.11);transform:translateY(-2px)}
+.ch-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ch-ph span{position:relative;display:block}
+.ch-ph img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}
+.ch-ph b{position:absolute;left:10px;bottom:10px;background:rgba(43,74,62,.88);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:980px;letter-spacing:.02em}
+.ch-tx{display:flex;flex-direction:column;gap:10px;padding:6px 8px}
+.ch-tx strong{font-size:clamp(20px,2.4vw,26px);line-height:1.2;letter-spacing:-.025em;font-weight:700;color:#fff}
+.ch-tx span{color:var(--mint);font-size:17px;line-height:1.5}
+.ch-tx em{font-style:normal;font-weight:600;color:#fff;margin-top:4px}
+@media (max-width:760px){.ch-card{grid-template-columns:1fr;padding:16px;gap:18px}.case-hub{margin-top:48px}}
+
 .rail-wrap{position:relative}
 .rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(22px,calc((100vw - var(--wrap))/2 + 22px)) 8px;scroll-padding-inline:max(22px,calc((100vw - var(--wrap))/2 + 22px));scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .rail::-webkit-scrollbar{display:none}
@@ -411,6 +426,13 @@ a.rc{color:inherit;text-decoration:none;cursor:pointer;-webkit-user-drag:none}a.
       <button class="rbtn" data-rail="railF" data-dir="1" aria-label="Avanti"><svg viewBox="0 0 12 12"><path d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
     </div>
     </div>
+  <div class="wrap case-hub" id="casi-clinici">
+    <h3 class="ch-t">Casi clinici</h3>
+    <a class="ch-card" href="caso-clinico-denti-piccoli-composito.html">
+      <span class="ch-ph"><span><img src="caso-denti-piccoli-prima.jpg" alt="Prima del trattamento: denti anteriori superiori molto piccoli" width="1264" height="842" loading="lazy" decoding="async"><b>Prima</b></span><span><img src="caso-denti-piccoli-dopo.jpg" alt="Dopo il trattamento: sei denti anteriori superiori restaurati in composito" width="1264" height="842" loading="lazy" decoding="async"><b>Dopo</b></span></span>
+      <span class="ch-tx"><strong>Denti anteriori di dimensioni ridotte: restauro estetico in composito</strong><span>Un caso clinico della Dr.ssa Vaniana Shemko: approccio additivo e conservativo, senza preparazione del dente. Foto prima e dopo e controllo a un anno.</span><em>Leggi il caso clinico →</em></span>
+    </a>
+  </div>
 </section>
 
 <section class="sec" id="processo"><span id="procesi" class="anchor" aria-hidden="true"></span><div class="wrap">
